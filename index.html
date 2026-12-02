@@ -312,7 +312,7 @@ h1 .zz { font-size: .5em; margin-left: .2em; vertical-align: .35em; cursor: help
 .fact { color: var(--blue); font-weight: 600; display: inline-block; transition: opacity .25s ease, transform .35s var(--ease), filter .25s ease; }
 .fact.out { opacity: 0; transform: translateY(-6px); filter: blur(3px); }
 
-/* "And right now?" — now carries the new book's cover */
+/* "And right now?" — the new book's cover's is commented out */
 .status { margin-top: 28px; border-radius: var(--r-lg); padding: 20px 22px 20px 26px; display: flex; gap: 18px; align-items: center; }
 .status .text { flex: 1; min-width: 0; }
 .status-header { font-size: 14px; font-weight: 600; color: var(--ink-3); margin-bottom: 2px; display: flex; align-items: center; gap: 8px; }
@@ -670,13 +670,14 @@ dialog[open]::backdrop { animation: fade .4s ease; }
       <p class="tagline-sub">Anyway, I have <span class="fact" id="fact">been in a band.</span></p>
     </div>
 
-    <a class="status glass lift reveal-later" href="https://a.co/d/0fW3NscM" target="_blank" rel="noopener">
+    <div class="status glass lift reveal-later"">
       <div class="text">
         <p class="status-header"><span class="live" aria-hidden="true"></span>And right now?</p>
         <p class="status-body">I’ve just got a Cambridge High Achievement Award for IT (Malaysia), for the second year in a row</p>
       </div>
-      <div class="mini"><img src="H11STSABLR.jpg" alt="" width="52" data-fallback="cover" data-title=""></div>
-    </a>
+     <!-- <div class="mini"><img src="H11STSABLR.jpg" alt="" width="52" data-fallback="cover" data-title=""></div>
+      -->
+    </div>
   </header>
 
   <main class="reveal-later">
